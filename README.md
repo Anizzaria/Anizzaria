@@ -1,2 +1,2 @@
 # Anizzaria
-Welcome to my little corner!
+Welcome to my little corner :)
