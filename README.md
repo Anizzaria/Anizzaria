@@ -1,2 +1,4 @@
 # Anizzaria
-Welcome to my little corner :)
+Welcome to my corner
+Have a look at my projects!
+Constructive feedback is welcomed :)
